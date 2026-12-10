@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-20T23:37:35Z",
+ "updated": "2026-12-10T19:14:12Z",
  "online": true,
  "servers": 2,
- "members": 37,
- "latency_ms": 22,
- "started": "2026-11-20T21:37:32Z",
+ "members": 36,
+ "latency_ms": 21,
+ "started": "2026-12-10T19:14:09Z",
  "shards": [
   {
    "id": 0,
    "online": true,
-   "latency_ms": 22,
+   "latency_ms": 21,
    "servers": 2,
-   "members": 37
+   "members": 36
   }
  ],
  "guild_hashes": [
