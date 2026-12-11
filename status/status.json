@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T01:53:30Z",
+ "updated": "2026-12-11T01:54:30Z",
  "online": true,
  "servers": 2,
  "members": 36,
- "latency_ms": 55,
+ "latency_ms": 21,
  "started": "2026-12-11T01:47:27Z",
  "shards": [
   {
    "id": 0,
    "online": true,
-   "latency_ms": 55,
+   "latency_ms": 21,
    "servers": 2,
    "members": 36
   }
